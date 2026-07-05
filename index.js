@@ -25,6 +25,17 @@ function updateTimeDisplay() {
   ).padStart(2, "0")}`;
 }
 
+function updateCurrentTime() {
+  const currentTime = document.getElementById("current-time");
+  const now = new Date();
+
+  currentTime.textContent = now.toLocaleTimeString("ko-KR", {
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+  });
+}
+
 function startTimer() {
   if (timerId !== null) {
     return;
@@ -69,3 +80,5 @@ window.addEventListener("storage", (event) => {
 window.addEventListener("pageshow", applySavedTimerTime);
 
 updateTimeDisplay();
+updateCurrentTime();
+setInterval(updateCurrentTime, 1000);

@@ -42,6 +42,21 @@ h1 {
   letter-spacing: 0;
 }
 
+.current-clock {
+  margin: -12px 0 24px;
+  font-size: 16px;
+  color: #475569;
+}
+
+.current-clock span {
+  display: inline-block;
+  min-width: 74px;
+  margin-left: 6px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #111827;
+}
+
 .time-display {
   margin-bottom: 32px;
   font-size: 72px;
